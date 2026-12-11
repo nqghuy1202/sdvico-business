@@ -1,0 +1,59 @@
+{
+  "targetBranch": "main",
+  "testCommand": "npm run test:fast",
+  "language": {
+    "conversation": "vi",
+    "docs": "vi",
+    "commit": "vi"
+  },
+  "workDir": ".scratch",
+  "maxFixAttempts": 2,
+  "maxFixTickets": 3,
+  "maxCriteria": 3,
+  "ticketTargetSeconds": 180,
+  "silenceThresholdSeconds": 600,
+  "batchTargetSeconds": 600,
+  "batchReviewThreshold": 3,
+  "parallel": 3,
+  "heavySlots": 1,
+  "fullCheckTiming": "moi-dot",
+  "submitTestCommand": "",
+  "submitLintCommand": "",
+  "generatedFilePatterns": [],
+  "typecheckCommand": "",
+  "fullCheckCommands": [
+    "npm test",
+    "node scripts/dogfood-gate.js"
+  ],
+  "depDirs": [
+    "node_modules"
+  ],
+  "stages": {
+    "implementer": {
+      "model": "claude-sonnet-5-5",
+      "effort": "medium"
+    },
+    "reviewer": {
+      "model": "claude-sonnet-5-5",
+      "effort": "high"
+    }
+  },
+  "testEnv": {
+    "target": "",
+    "login": "",
+    "allowWrite": false
+  },
+  "repo": {
+    "commitHook": false,
+    "docCoupling": false,
+    "lightCommitGate": false,
+    "glossary": null,
+    "adrDir": "docs/adr",
+    "webUi": false,
+    "astryx": false,
+    "docCouplingRule": "",
+    "hookChecks": [],
+    "docUpdateTiming": "cung-commit",
+    "systemMap": "docs/ban-do-he-thong.md"
+  }
+}
